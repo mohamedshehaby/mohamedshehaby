@@ -1,86 +1,60 @@
-# Hi there! 👋
+# Hi, I'm Mohamed 👋
 
-I'm Mohamed Shehaby, a passionate Front-end Web Developer specializing in React and Next.js. With 2 years of hands-on experience in web development, I thrive on creating beautiful and intuitive user interfaces that deliver exceptional user experiences.
+Frontend engineer in Cairo, building with **Next.js, React and TypeScript**. I work at [Mazaady](https://www.mazaady.com), an online auction and marketplace platform, where I ship features end to end, from the UI to tests and production monitoring.
 
-## 💼 Currently Seeking Opportunities
+## What I work on
 
-I'm actively seeking new opportunities to collaborate on exciting projects where I can leverage my skills in React and Next.js to drive innovation and deliver impactful solutions.
+- **Marketplace web app** on the Next.js App Router, in four languages (Arabic, English, French, Turkish) with full right-to-left support
+- **Live auctions**: real-time bidding with Pusher, live video over WebRTC, and countdowns
+- **Push notifications** with Firebase Cloud Messaging, and routing each notification to the right screen
+- **Security and reliability**: signed API requests, a Content Security Policy rollout, and Sentry error triage
+- **Media uploads** straight to S3 with presigned URLs, plus image cropping and validation
+- **Testing**: unit and integration tests with Vitest, end-to-end tests with Playwright
 
-## 🚀 Expertise
+## Featured projects
 
-- Developing responsive and dynamic web applications using React and Next.js.
-- Crafting clean, modular, and maintainable code for scalable projects.
-- Integrating RESTful APIs and GraphQL to fetch and manage data efficiently.
-- Optimizing performance and ensuring cross-browser compatibility for seamless user experiences.
-- Collaborating with cross-functional teams to translate design concepts into functional interfaces.
+### 🎬 [Watch Wave](https://github.com/mohamedshehaby/watch-wave) · [Live demo](https://watch-wave-beta.vercel.app)
+Movie and TV tracker on the TMDB API. Rate titles, track episodes, build and share lists, follow actors and directors, see viewing stats, find what's on your streaming services, and import from IMDb or Letterboxd.
+`Next.js` `TypeScript` `TMDB API` `Auth: email, GitHub, Google`
 
-## 🌟 Let's Connect!
+### 🎵 [Sound Sync](https://github.com/mohamedshehaby/sound-sync) · [Live demo](https://soundsync-eight.vercel.app/)
+Music streaming app with playlists and recommendations.
+`Next.js` `TypeScript`
 
-Let's connect and explore how we can work together to bring your ideas to life! Feel free to reach out via 
-- Email: mohamedshehaby365@gmail.com
-- Linkedin: [Linkedin](https://www.linkedin.com/in/mohamed-el-shehaby/)
+### 📡 [Ericsson Cell Tower Dashboard](https://github.com/mohamedshehaby/ericsson-cell-tower-dashboard) · [Live demo](https://ericsson-cell-tower-dashboard.vercel.app)
+Dashboard for cell tower data.
+`React` `TypeScript`
 
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-</div>
-
-###
+## Tech I use
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/mohamed-shehaby/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/moshehaby365" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="mailto:mohamedshehaby365@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="MUI" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="40" alt="Vitest" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="40" alt="Playwright" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="Firebase" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sentry/sentry-original.svg" height="40" alt="Sentry" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" height="40" alt="Vercel" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
 </div>
 
-###
+<p align="center">TanStack Query · Zustand · React Hook Form · Zod · next-intl</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedshehaby&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamedshehaby&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+## Contact
 
-###
+[LinkedIn](https://www.linkedin.com/in/mohamed-shehaby/) · [X](https://x.com/moshehaby365) · [Email](mailto:mohamedshehaby365@gmail.com)
